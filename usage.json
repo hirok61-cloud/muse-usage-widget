@@ -1,10 +1,10 @@
 {
   "plan": "free",
-  "weeklyUsedPercent": 5,
-  "weeklyRemainingPercent": 95,
+  "weeklyUsedPercent": 7,
+  "weeklyRemainingPercent": 93,
   "weeklyResetsAt": "2027-01-09T07:12:00+09:00",
   "weeklyResetsLabel": "1月9日(土) 7:12",
-  "additionalTokensUsedPercent": 0,
-  "additionalTokensLeft": "",
-  "updatedAt": "2027-01-02T21:44:03+09:00"
+  "additionalTokensUsedPercent": 4,
+  "additionalTokensLeft": "28億",
+  "updatedAt": "2027-01-03T00:44:02+09:00"
 }
